@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>トップページ</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+    </head>
+    <body class="bg-white">
+        <!-- ヘッダー　-->
+        <header class="bg-sky-100 shadow px-4 py-2">
+            <div class="max-w-8xl mx-auto flex flex-col md:flex-row md:justify-between md:items-center">
+                <h1 class="text-2xl md:text-4xl font-bold text-gray-700 pl-4 py-2">水川大学</h1>
+                <div class="flex flex-col md:flex-row gap-4 text-sm md:text-lg">
+                    <a href="#" class="text-gray-700 hover:scale-105 hover:text-sky-600 transition pl-4">ホーム</a>
+                    <a href="#" class="text-gray-700 hover:scale-105 hover:text-sky-600 transition pl-4">学部・学科</a>
+                    <a href="#" class="text-gray-700 hover:scale-105 hover:text-sky-600 transition pl-4">活動内容</a>
+                    <a href="#" class="text-gray-700 hover:scale-105 hover:text-sky-600 transition pl-4">お問い合わせ</a>
+                </div>
+            </div>
+        </header>
+        
+        <main>
+            <div class="hidden md:block">
+                <img src="universal students image.jpg" alt="大学のイメージ" class="w-4xl h-96 mx-auto mt-4">
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 px-4 mx-auto mt-4 mx-4">
+                <div class="bg-gray-50 shadow rounded-lg p-4 hover:shadow-lg transition">
+                    <h2 class="font-bold text-gray-800 text-2xl mb-2">学長挨拶</h2>
+                    <p class="text-gray-700">水川大学の学長として、皆様に心からのご挨拶を申し上げます。学問の探求と人間性の成長を重視し、学生が自らの可能性を最大限に引き出せる環境を提供しています。</p>
+                </div>
+                <div class="bg-gray-50 shadow rounded-lg p-4 hover:shadow-lg transition">
+                    <h2 class="font-bold text-gray-800 text-2xl mb-2">入学案内</h2>
+                    <p class="text-gray-700">入学に関する重要な情報をご紹介します。</p>
+                    <p class="text-blue-500 hover:text-blue-600 text-end">→もっと見る</p>
+                </div>
+                <div class="bg-gray-50 shadow rounded-lg p-4 hover:shadow-lg transition">
+                    <h2 class="font-bold text-gray-800 text-2xl mb-2">海外留学</h2>
+                    <p class="text-gray-700">海外留学プログラム</p>
+                    <p class="text-blue-500 hover:text-blue-600 text-end">→もっと見る</p>
+                </div>
+            </div>    
+        </main>
+
+        <footer class="bg-sky-100 text-gray-500 text-lg text-center py-4 mt-6">© 2026 水川大学</footer>
+    </body>
+</html>
